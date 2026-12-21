@@ -47,7 +47,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/abhishekgurjarin/ecommerce.git
+   git clone https://github.com/abhishekboadgurjar/ecommerce.git
    cd mern-ecommerce
    ```
 
@@ -164,8 +164,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📬 Contact
 
-- **GitHub**: [@abhishekgurjarin](https://github.com/abhishekgurjarin)
-- **Project Link**: [https://github.com/abhishekboadgurjar/Ecommerce](https://github.com/abhishekgurjarin/Ecommerce)
+- **GitHub**: [@abhishekboadgurjar](https://github.com/abhishekboadgurjar)
+- **Project Link**: [https://github.com/abhishekboadgurjar/Ecommerce](https://github.com/abhishekboadgurjar/Ecommerce)
 ---
 
 ⭐ **Don't forget to star this repository if you found it useful!** ⭐
